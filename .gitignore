@@ -1,0 +1,9 @@
+# Generated output (cards + intermediate HTML) — derived, never committed.
+dist/
+
+# Dependencies (none today, but keep it future-proof)
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+*.log

@@ -1,0 +1,15 @@
+{
+  "name": "azkar-cards",
+  "version": "0.1.0",
+  "description": "Generate calm, readable azkar image cards (light/dark) from verified text.",
+  "type": "module",
+  "license": "0BSD",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "node generate.mjs",
+    "fonts": "node scripts/get-fonts.mjs",
+    "import-content": "node scripts/import-content.mjs"
+  }
+}
